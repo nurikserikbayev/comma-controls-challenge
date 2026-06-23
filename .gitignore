@@ -3,3 +3,7 @@ data/
 report.html
 models/tinyphysics_*.onnx
 *.swp
+*.backup
+*.backup.pkl
+precompute.log
+solution.zip
