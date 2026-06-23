@@ -23,6 +23,16 @@
 
 > `total_cost = 50 · lataccel_cost + jerk_cost`. Lower is better. The challenge's "competitive" bar is `< 100`.
 
+### Cost distributions (replay vs PID, 5000 segments)
+
+![Cost distribution](imgs/cost_distribution.png)
+
+### Sample rollouts — desired vs achieved lateral acceleration
+
+![Sample rollouts](imgs/sample_rollouts.png)
+
+*Green = desired trajectory, red = this solution (`replay`), blue = PID baseline. The dashed line marks where control begins.*
+
 ---
 
 ## 🧠 The problem
