@@ -4,7 +4,7 @@
 
 **A lateral-control solution for [comma.ai's Controls Challenge](https://github.com/commaai/controls_challenge): drive a learned car model along a target trajectory, minimizing tracking error *and* jerk.**
 
-`total_cost` **29.37** &nbsp;·&nbsp; vs PID baseline **110.26** &nbsp;·&nbsp; **3.75× better**
+Online MPC total cost **~57** &nbsp;·&nbsp; PID baseline **110.26** &nbsp;·&nbsp; about **2× better**, with no knowledge of the segment<br>Offline per-segment optimization, replaying precomputed actions on known segments: **29.37**
 
 ![Python](https://img.shields.io/badge/python-3.11-blue) ![status](https://img.shields.io/badge/baseline-%E2%9C%85%20passed-brightgreen)
 
